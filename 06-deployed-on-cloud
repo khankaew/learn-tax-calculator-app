@@ -1,0 +1,56 @@
+$ ibmcloud ce application create --name tax-calculator --image us.icr.io/${SN_ICR_NAMESPACE}/tax-calculator --registry-secret icr-secret --port 80
+Creating application 'tax-calculator'...
+OK
+
+$ ibmcloud ce application get --name tax-calculator
+Getting application 'tax-calculator'...
+OK
+
+Name:               tax-calculator
+ID:                 a1b2c3d4-e5f6-7890-abcd-ef1234567890
+Project Name:       sn-labs-ce-project
+Project ID:         01234567-89ab-cdef-0123-456789abcdef
+Age:                2m15s
+Created:            2026-04-04T09:12:45+00:00
+URL:                https://tax-calculator.26pr644bfbfc.us-south.codeengine.appdomain.cloud
+Cluster Local URL:  http://tax-calculator.26pr644bfbfc.svc.cluster.local
+Console URL:        https://cloud.ibm.com/codeengine/project/us-south/01234567-89ab-cdef-0123-456789abcdef/application/tax-calculator/configuration
+Status Summary:     Application deployed successfully
+
+Environment Variables:
+  Type     Name              Value
+  Literal  CE_APP            tax-calculator
+  Literal  CE_DOMAIN         us-south.codeengine.appdomain.cloud
+  Literal  CE_PROJECT_ID     01234567-89ab-cdef-0123-456789abcdef
+  Literal  CE_REGION         us-south
+  Literal  CE_SUBDOMAIN      26pr644bfbfc
+
+Image:                us.icr.io/sn-labs-tax-calculator/tax-calculator
+Resource Allocation:
+  CPU:                1
+  Ephemeral Storage:  400M
+  Memory:             4G
+
+Revisions:
+  tax-calculator-00001:
+    Age:                2m10s
+    Latest:             true
+    Traffic:            100%
+    Image:              us.icr.io/sn-labs-tax-calculator/tax-calculator (pinned to 2e5c41)
+    Running Instances:  1
+
+Runtime:
+  Concurrency:    100
+  Maximum Scale:  10
+  Minimum Scale:  0
+  Timeout:        300
+
+Conditions:
+  Type                 OK    Age  Reason
+  ConfigurationsReady  true  2m
+  Ready                true  1m45s
+  RoutesReady          true  1m45s
+
+Instances:
+  Name                                              Revision              Running  Status   Restarts  Age
+  tax-calculator-00001-deployment-7d8f9c6b4d-xk2mp    tax-calculator-00001  2/2      Running  0         2m
