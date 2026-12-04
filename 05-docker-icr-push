@@ -1,0 +1,21 @@
+$ ibmcloud cr login
+Logging 'docker' in to 'us.icr.io'...
+OK
+
+$ docker tag tax-calculator us.icr.io/sn-labs-tax-calculator/tax-calculator
+$ docker push us.icr.io/sn-labs-tax-calculator/tax-calculator
+The push refers to repository [us.icr.io/sn-labs-tax-calculator/tax-calculator]
+f1c9b4fd7b4a: Pushed
+5839d8b3d100: Pushed
+7bc3c072f7b6: Pushed
+fefbecd15abc: Pushed
+e8ffb119deac: Pushed
+48457119d4a6: Pushed
+7ea40f25c59e: Pushed
+df67625d0d60: Pushed
+fac7e31e2c81: Pushed
+e9e9e661183b: Pushed
+48fb00926fe4: Pushed
+4ae6db10c92a: Pushed
+fe7e9c25fd18: Pushed
+latest: digest: sha256:2e5c41ccfe4f96a3a1beb3ef8f95eb3c318d33eebe5d96de9680d2726e054a83 size: 856

@@ -1,0 +1,5 @@
+$ docker run -d -p 8080:80 --name tax-calculator tax-calculator
+325cf44c3fe2b1cdbcad51772f52fca2942ac21f403a31d5638874e0aaf115a6
+$ docker ps
+CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS                  PORTS                                         NAMES
+325cf44c3fe2   tax-calculator       "/docker-entrypoint.…"   2 seconds ago   Up 1 second             0.0.0.0:8080->80/tcp, [::]:8080->80/tcp       tax-calculator

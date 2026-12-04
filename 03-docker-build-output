@@ -1,0 +1,104 @@
+$ docker build -t tax-calculator .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 304B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/nginx:latest
+#2 DONE 6.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 63B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 8.21kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/nginx:latest@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
+#5 resolve docker.io/library/nginx:latest@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3 0.0s done
+#5 DONE 0.1s
+
+#5 [1/6] FROM docker.io/library/nginx:latest@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
+#5 sha256:fe7e9c25fd18a3034fb1c7062cf230d88513fec36d4c6a7af195822c8e0831dd 0B / 1.21kB 0.2s
+#5 sha256:48457119d4a609df81076b8526f32ad6112753adfe51fda11deef844cb559a90 0B / 1.40kB 0.2s
+#5 sha256:48457119d4a609df81076b8526f32ad6112753adfe51fda11deef844cb559a90 1.40kB / 1.40kB 0.3s done
+#5 sha256:e8ffb119deacc8c7a3bf268f832d79acb8dfc2bb4ae4f8d8243d82f7141975bd 0B / 406B 0.2s
+#5 sha256:fac7e31e2c81bddc5de0eb648fb5d8f762a1541b3c9d624dd803a72699f63ac7 0B / 966B 0.2s
+#5 sha256:7bc3c072f7b6d7887f9c791a426cbb618244454d9c8bd03b081beae04fad646a 0B / 628B 0.2s
+#5 sha256:fe7e9c25fd18a3034fb1c7062cf230d88513fec36d4c6a7af195822c8e0831dd 1.21kB / 1.21kB 0.6s done
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 0B / 32.01MB 0.2s
+#5 sha256:e8ffb119deacc8c7a3bf268f832d79acb8dfc2bb4ae4f8d8243d82f7141975bd 406B / 406B 0.8s done
+#5 sha256:fac7e31e2c81bddc5de0eb648fb5d8f762a1541b3c9d624dd803a72699f63ac7 966B / 966B 0.9s done
+#5 sha256:7bc3c072f7b6d7887f9c791a426cbb618244454d9c8bd03b081beae04fad646a 628B / 628B 0.6s done
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 0B / 30.20MB 0.2s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 2.10MB / 32.01MB 0.6s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 4.19MB / 32.01MB 0.9s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 6.29MB / 32.01MB 1.2s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 8.39MB / 32.01MB 1.5s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 2.10MB / 30.20MB 1.4s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 10.49MB / 32.01MB 1.8s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 12.58MB / 32.01MB 2.1s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 14.68MB / 32.01MB 2.4s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 4.19MB / 30.20MB 2.3s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 16.78MB / 32.01MB 2.9s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 18.87MB / 32.01MB 3.2s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 6.29MB / 30.20MB 3.0s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 20.97MB / 32.01MB 3.5s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 23.07MB / 32.01MB 3.9s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 8.39MB / 30.20MB 3.8s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 25.17MB / 32.01MB 4.4s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 10.49MB / 30.20MB 4.4s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 27.26MB / 32.01MB 4.7s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 29.36MB / 32.01MB 5.1s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 12.58MB / 30.20MB 5.0s
+#5 sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 32.01MB / 32.01MB 5.6s done
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 15.62MB / 30.20MB 5.4s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 17.83MB / 30.20MB 5.7s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 19.92MB / 30.20MB 6.0s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 23.07MB / 30.20MB 6.3s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 25.17MB / 30.20MB 6.6s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 28.31MB / 30.20MB 6.9s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 30.20MB / 30.20MB 7.1s done
+#5 extracting sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6
+#5 extracting sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 0.9s done
+#5 DONE 9.0s
+
+#5 [1/6] FROM docker.io/library/nginx:latest@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
+#5 extracting sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68
+#5 extracting sha256:e9e9e661183b49a02f4cb6869e1cb20bad78e24e2a1638dbc62dc8a821880e68 0.4s done
+#5 DONE 9.4s
+
+#5 [1/6] FROM docker.io/library/nginx:latest@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
+#5 extracting sha256:7bc3c072f7b6d7887f9c791a426cbb618244454d9c8bd03b081beae04fad646a done
+#5 extracting sha256:fac7e31e2c81bddc5de0eb648fb5d8f762a1541b3c9d624dd803a72699f63ac7 done
+#5 extracting sha256:e8ffb119deacc8c7a3bf268f832d79acb8dfc2bb4ae4f8d8243d82f7141975bd done
+#5 extracting sha256:fe7e9c25fd18a3034fb1c7062cf230d88513fec36d4c6a7af195822c8e0831dd done
+#5 extracting sha256:48457119d4a609df81076b8526f32ad6112753adfe51fda11deef844cb559a90 done
+#5 DONE 9.4s
+
+#6 [2/6] COPY favicon.ico /usr/share/nginx/html/favicon.ico
+#6 DONE 0.5s
+
+#7 [3/6] COPY index.html /usr/share/nginx/html/index.html
+#7 DONE 0.0s
+
+#8 [4/6] COPY script.js /usr/share/nginx/html/script.js
+#8 DONE 0.0s
+
+#9 [5/6] COPY style.css /usr/share/nginx/html/style.css
+#9 DONE 0.0s
+
+#10 [6/6] COPY taxCalculator.js /usr/share/nginx/html/taxCalculator.js
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers 0.1s done
+#11 exporting manifest sha256:bd3a80336177ef8bd03040d2779bca49541907ebb1a2c4b0b815698c3153a674 done
+#11 exporting config sha256:378eb49033b0c8cbb0c11e2e3bb48c94fe5c800c418bfecd9ae80ff2487efdd5 done
+#11 exporting attestation manifest sha256:5d098dafb8181fc63e99817429eae3028aff2d59ca9e358a9bfba14d02e6f96e done
+#11 exporting manifest list sha256:2e5c41ccfe4f96a3a1beb3ef8f95eb3c318d33eebe5d96de9680d2726e054a83 done
+#11 naming to docker.io/library/tax-calculator:latest done
+#11 unpacking to docker.io/library/tax-calculator:latest 0.0s done
+#11 DONE 0.1s

@@ -1,0 +1,9 @@
+$ npx jasmine
+Randomized with seed 46032
+Started
+.......
+
+
+7 specs, 0 failures
+Finished in 0.002 seconds
+Randomized with seed 46032 (jasmine --random=true --seed=46032)
